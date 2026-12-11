@@ -1,13 +1,6 @@
 {
   "source": "PP15.ONE",
-  "timestamp": "2026-12-11T04:04:11.378Z",
-  "currency": "USD",
-  "pricePerM2PPC": 24.76,
-  "athPricePerM2PPC": 25.49,
-  "volume24hPPC": 0,
-  "liquidityPPC": 44196.6,
-  "totalSupplyM2": 399989,
-  "cumulativeSoldM2": 1785,
-  "availableSupplyM2": 398204,
-  "islands": 591
+  "timestamp": "2026-12-11T10:20:52.931Z",
+  "status": "retired",
+  "note": "This feed is retired. Signed state snapshots remain in snapshots/."
 }
