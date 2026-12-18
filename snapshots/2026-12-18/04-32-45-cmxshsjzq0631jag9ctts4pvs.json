@@ -1,0 +1,19 @@
+{
+  "snapshotId": "cmxshsjzq0631jag9ctts4pvs",
+  "timestamp": "2026-12-18T04:32:45.878Z",
+  "transactionCount": 111345,
+  "latestTxId": "ONCHAIN_BASE:0x42fa2ad301ae72e14a07e8f95e1e9828a776876274796b5d53f063aee8146fae:23",
+  "latestContentHash": "UvtRdPUQoDQd45/OtN+LbWJ55prxMfZ4ujOVsjwWX+U=",
+  "snapshotHash": "vsIN5jXecW16Yq/JkoAtz80LnPqFxJwCl9iBR2lhxjc=",
+  "snapshotSignature": "1grP6X4CABHXx3iVInhHBlqMWih/E3J/Q7+us74cDHvAFQUCplwLIg7oKEnFaY2lXiFsloVYn0BgD63ncC3/Ag==",
+  "keyId": "k1",
+  "chainStatus": {
+    "type": "recent",
+    "valid": true,
+    "lastValidated": "2026-12-18T04:29:05.035Z",
+    "transactionsChecked": 100
+  },
+  "signedBy": "dSfTsIw3UXImjUwBWAlK5PBL66SwA8yAxu5VbQa+cOk=",
+  "algorithm": "Ed25519 over SHA-256(contentHash chain)",
+  "verify": "https://pp15.one/api/snapshots/cmxshsjzq0631jag9ctts4pvs"
+}
